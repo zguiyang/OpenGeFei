@@ -209,6 +209,8 @@ function parseHash() {
 
 function render() {
   const route = parseHash();
+  // 打开正文时退出搜索视图
+  if (route.view === 'reader' && state.query) { state.query = ''; $('#search').value = ''; }
   // 顶栏高亮
   let active = route.view === 'reader' ? kindOfPath(route.path) : route.section;
   document.querySelectorAll('#tabs a').forEach((a) => a.classList.toggle('active', a.dataset.section === active));
