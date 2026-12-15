@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenGeFei · 哥飞出海文章库</title>
+<meta name="description" content="哥飞公众号 405 篇文章、15 章教程、37 个群友故事、1282 条报喜的本地化阅读站">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <button id="sidebarToggle" class="icon-btn" title="目录" aria-label="切换目录">☰</button>
+  <a class="brand" href="#/articles">⛵ OpenGeFei <span class="brand-sub">哥飞出海文章库</span></a>
+  <nav class="tabs" id="tabs">
+    <a href="#/articles" data-section="articles">文章</a>
+    <a href="#/guide" data-section="guide">教程</a>
+    <a href="#/stories" data-section="stories">故事</a>
+    <a href="#/wall" data-section="wall">报喜墙</a>
+    <a href="#/community" data-section="community">社群索引</a>
+    <a href="#/order" data-section="order">推荐阅读</a>
+  </nav>
+  <div class="topbar-right">
+    <input id="search" type="search" placeholder="全文搜索…（按 / 聚焦）" autocomplete="off">
+    <button id="themeToggle" class="icon-btn" title="切换主题">🌙</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-title" id="sidebarTitle">目录</div>
+    <ul class="dir" id="dir"></ul>
+    <div class="sidebar-foot" id="readProgress"></div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="toolbar" id="toolbar"></div>
+    <div id="content" class="content"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/vendor/purify.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
